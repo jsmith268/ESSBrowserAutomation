@@ -1,0 +1,34 @@
+{
+  "name": "essbrowserautomation",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "test:login": "ts-node src/scripts/test-login.ts",
+    "test:create-customer": "ts-node src/scripts/test-create-customer.ts",
+    "demo": "ts-node src/scripts/demo.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jsmith268/ESSBrowserAutomation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jsmith268/ESSBrowserAutomation/issues"
+  },
+  "homepage": "https://github.com/jsmith268/ESSBrowserAutomation#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "playwright": "^1.58.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2"
+  }
+}
